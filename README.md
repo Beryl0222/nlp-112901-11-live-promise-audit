@@ -4,12 +4,12 @@
 
 `materials/inbox.json` 是版本 1 的来件包。每条记录含包内唯一 `id`、资料种类 `kind`、提供方或业务归档范围 `namespace`、接收顺序 `received_order`、标题 `title`、正文 `text` 和原件提供的包内引用 `references`。接收顺序可以不同于正文载明的业务时间。包内编号和引用用于定位来件。正文里的同号对象与别名仍按各自来源区分。正文包含来件方原话及其陈述的业务时间和条件，换行是原文内容的一部分。
 
-此包包含`transcript`（如活动开场 20:01）、`evidence`（如商家第一次提交）、`notice`（如原巡查通知 N1）、`review-slot`（如复核容量）、`complaint`（如老客补证甲）、`offer-log`（如商品卡 20:12至20:14）、`catalog`（如商品名册）等资料。引用可以指向同时归档或随后补录的来件。
+来件有直播口播、商品卡和投诉，巡查办公室另存材料期限、人员时段和预约通知。后台检查记录和观众实际结算截图是分别归档的原文，均保有原来件的时间和范围。了解既有预约，可查看 r09、r13 与 r17。
 
 运行环境为 Python 3.11.2，使用标准库。运行以下命令可以浏览资料索引、查看原文和核对资料引用。
 
 ```bash
 python3 inspect_inputs.py materials/inbox.json
-python3 inspect_inputs.py materials/inbox.json --record r10
+python3 inspect_inputs.py materials/inbox.json --record r14
 python3 -m unittest discover -s tests -v
 ```
