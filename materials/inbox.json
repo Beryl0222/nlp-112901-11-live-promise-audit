@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "catalog",
+      "namespace": "shop",
+      "received_order": 1,
+      "title": "商品名册",
+      "text": "翡翠露白瓶 500mL 又叫绿标。翡翠露调饮套装包含格纹杯和两小瓶，不是白瓶规格。外壳与常规商品不同。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "transcript",
+      "namespace": "room-a",
+      "received_order": 2,
+      "title": "活动开场 20:01",
+      "text": "观众：绿标一瓶多少？主播：老客20:10到20:15能买绿标五百毫升，每瓶一百。主持助理：新客17分再看。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r03",
+      "kind": "transcript",
+      "namespace": "room-a",
+      "received_order": 3,
+      "title": "20:08 口播",
+      "text": "主播：再强调一下，刚才那个老客承诺推迟两分钟，新客那句只是说看演示，没说让你买。套装可以先买。",
+      "references": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "id": "r04",
+      "kind": "offer-log",
+      "namespace": "room-a",
+      "received_order": 4,
+      "title": "商品卡 20:12至20:14",
+      "text": "格纹杯套装上架100元可见，所有用户可下单。标注绿标系列。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "offer-log",
+      "namespace": "room-a",
+      "received_order": 5,
+      "title": "商品卡 20:14至20:18",
+      "text": "绿标白瓶在该区间有库存，价格未知，系统没返回可见人群。",
+      "references": [
+        "r01",
+        "r02",
+        "r03"
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "complaint",
+      "namespace": "room-a",
+      "received_order": 6,
+      "title": "老客补证甲",
+      "text": "20:15之前从老客入口看到满140才能下单，截图注明白瓶。",
+      "references": [
+        "r01",
+        "r02",
+        "r05"
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "complaint",
+      "namespace": "room-a",
+      "received_order": 7,
+      "title": "新客补证乙",
+      "text": "20:17看到套装卡片，未看到白瓶。",
+      "references": [
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "review-slot",
+      "namespace": "audit",
+      "received_order": 8,
+      "title": "复核容量",
+      "text": "本场两个巡查时段。人群可见性和售价可以同时复核，但截止不同，白瓶老客证据周二前补齐。",
+      "references": []
+    },
+    {
+      "id": "r09",
+      "kind": "notice",
+      "namespace": "room-a",
+      "received_order": 9,
+      "title": "原巡查通知 N1",
+      "text": "白瓶和活动套装已有共用窗口，保留两个查证对象，通知已送达商家。",
+      "references": [
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r08"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "evidence",
+      "namespace": "room-a",
+      "received_order": 10,
+      "title": "商家第一次提交",
+      "text": "白瓶20:14后在老客甲所在测试组显示100元。只附了该小组和该时段的单据。",
+      "references": [
+        "r05",
+        "r06",
+        "r09"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "transcript",
+      "namespace": "room-b",
+      "received_order": 11,
+      "title": "独立活动",
+      "text": "主持人明确说明绿标是展示品。展示后卖的是另一款常规白酒，价目已公告。",
+      "references": [
+        "r01"
+      ]
+    }
+  ]
+}
